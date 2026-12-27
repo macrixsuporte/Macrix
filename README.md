@@ -4,7 +4,7 @@
 
 Keyboard and mouse macros for Windows, no code required. Macrix waits for the right image to show up on screen, then presses your keys and clicks for you.
 
-**[Download the latest version](https://github.com/macrixsuporte/macrix/releases/latest)** (get the `Macrix-Setup` file) · Windows 10 and 11 · free, no sign-up · [Website](https://macrixsuporte.github.io/macrix/)
+**[Download the latest version](https://github.com/macrixsuporte/Macrix/releases/latest)** (get the `Macrix-Setup` file) · Windows 10 and 11 · free, no sign-up · [Website](https://macrixsuporte.github.io/Macrix/)
 
 ![Macrix main window with an action list in mixed mode](images/04.webp)
 
@@ -35,7 +35,7 @@ Keyboard and mouse macros for Windows, no code required. Macrix waits for the ri
 
 ## Windows flagged the installer?
 
-Programs that simulate the keyboard and mouse are often flagged by mistake. Download Macrix only from this page, check the file as shown below, and then follow the [step-by-step guide with pictures](https://macrixsuporte.github.io/macrix/#guide).
+Programs that simulate the keyboard and mouse are often flagged by mistake. Download Macrix only from this page, check the file as shown below, and then follow the [step-by-step guide with pictures](https://macrixsuporte.github.io/Macrix/#guide).
 
 ## Check your download
 

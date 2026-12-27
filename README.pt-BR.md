@@ -4,7 +4,7 @@
 
 Macros de teclado e mouse para Windows, sem programar. O Macrix espera a imagem certa aparecer na tela e então aperta as teclas e clica por você.
 
-**[Baixar a versão mais nova](https://github.com/macrixsuporte/macrix/releases/latest)** (pegue o arquivo `Macrix-Setup`) · Windows 10 e 11 · grátis, sem cadastro · [Site](https://macrixsuporte.github.io/macrix/)
+**[Baixar a versão mais nova](https://github.com/macrixsuporte/Macrix/releases/latest)** (pegue o arquivo `Macrix-Setup`) · Windows 10 e 11 · grátis, sem cadastro · [Site](https://macrixsuporte.github.io/Macrix/)
 
 ![Janela principal do Macrix com uma lista de ações no modo misto](images/04.webp)
 
@@ -37,7 +37,7 @@ As fotos estão em inglês, mas o programa tem português.
 
 ## O Windows bloqueou o instalador?
 
-Programas que simulam teclado e mouse costumam ser bloqueados por engano. Baixe o Macrix só por esta página, confira o arquivo como mostrado abaixo e então siga o [passo a passo com imagens](https://macrixsuporte.github.io/macrix/#guide) (em inglês).
+Programas que simulam teclado e mouse costumam ser bloqueados por engano. Baixe o Macrix só por esta página, confira o arquivo como mostrado abaixo e então siga o [passo a passo com imagens](https://macrixsuporte.github.io/Macrix/#guide) (em inglês).
 
 ## Confira o arquivo baixado
 
